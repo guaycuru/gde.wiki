@@ -52,7 +52,9 @@ R: SIM! Os seguintes atalhos podem ser utilizados a vontade:
 *   gde.ir/arvore -> Acessa diretamente sua Árvore de disciplinas
 *   gde.ir/planejador -> Acessa diretamente seu Planejador de matrículas
 *   gde.ir/b/BUSCA -> Faz uma busca universal no gde (Exemplo gde.ir/b/"eddy toshiyuki")
-*   gde.ir/g/NomeDoGrupo -> Acessa diretamente o Grupo (Exemplo gde.ir/g/gde)
+
+**P: Estou com um problema ou uma dúvida não listada aqui, o que eu faço?**  
+R: Nesse caso, crie uma [nova issue](https://github.com/guaycuru/gde/issues) que iremos tentar solucionar sua dúvida ou problema o mais rápido possível!  
 
 ### Sobre o GDE
 
