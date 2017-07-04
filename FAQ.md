@@ -22,14 +22,14 @@ R: Para eliminar Disciplinas Eletivas, busque pela Disciplina que você cursou c
 **P: Troquei de curso ou modalidade na Unicamp mas o GDE continua mostrando o curso anterior, como corrijo isso?**  
 R: Acesse o menu Social -> Editar Perfil e, na aba "Acadêmico", altere seu curso / modalidade / catálogo.  
 
+**P: Estou cursando uma disciplina equivalente à uma disciplina do meu currículo, e esta desapareceu da árvore, por quê?**  
+R: Infelizmente esse é um comportamento esperado dada a complexidade da árvore e disciplinas equivalentes. Possivelmente será corrigida algum dia. Uma [issue](https://github.com/guaycuru/gde/issues/11) já foi aberta para isso.  
+
 **P: Como editar meu perfil?**  
 R: Para editar seu perfil, existe um link embaixo da sua foto (_Editar Perfil_). Lá você pode por suas informações pessoais, foto, email para contato e por aí vai. Além de poder editar opções de privacidade para sua árvore de disciplinas. Aconselhamos que deixe seu perfil sempre atualizado.  
 
 **P: Como adiciono um amigo?**  
-R: Primeiramente, deve-se fazer uma busca pelo nome de seu amigo utilizando o campo no canto direito superior. Ao encontrar seu amigo, selecione-o e clique no link para adicioná-lo.  
-
-**P: Como aceitar um pedido de amizade?**  
-R: Os pedidos de amizade ficam perto do link _<u>Amigos</u>_, sendo uma imagem amarela. Não há como errar :)  
+R: Primeiramente, deve-se fazer uma busca pelo nome de seu amigo utilizando o campo no canto direito superior. Ao encontrar seu amigo, selecione-o e clique no link para adicioná-lo.    
 
 **P: Como achar uma sala, um professor ou disciplina?**  
 R: Basta fazer uma pesquisa utilizando o campo de busca no canto direito superior e apertar o botão _Enter_ ou clicar na lupa. Em seguida, os resultados aparecerão. Entre na aba desejada e divirta-se.  
@@ -75,5 +75,5 @@ R: Bom, o GDE serve para:
 R: Precisa significar alguma coisa? No início significava, mas com as novas funcionalidades que ele foi agregando, o termo original perdeu um pouco do sentido.  
 
 **P: Quem está por trás do GDE?**  
-R: Além de mim ([Felipe Guaycuru](http://twitter.com/guaycuru/), pros que tenham preguiça de fazer uma consulta por Guaycuru), grande parte da sua existência se deve à minha esposa Najara, à minha irmã Paula Guaycuru e aos meus amigos que cumprem as funções (voluntariamente) de beta-testers, além de sempre estarem dando sugestões e me incentivando a continuar.  
+R: Além de mim ([Felipe Guaycuru](http://twitter.com/guaycuru/), pros que tenham preguiça de fazer uma consulta por Guaycuru), grande parte da sua existência se deve à minha esposa Najara, à minha irmã Paula Guaycuru e aos meus amigos que cumprem as funções de beta-testers, além de sempre estarem dando sugestões e me incentivando a continuar.  
 
