@@ -75,5 +75,5 @@ R: Bom, o GDE serve para:
 R: Precisa significar alguma coisa? No início significava, mas com as novas funcionalidades que ele foi agregando, o termo original perdeu um pouco do sentido.  
 
 **P: Quem está por trás do GDE?**  
-R: Além de mim ([Felipe Guaycuru](http://twitter.com/guaycuru/), pros que tenham preguiça de fazer uma consulta por Guaycuru), grande parte da sua existência se deve à minha esposa Najara, à minha irmã Paula Guaycuru e aos meus amigos que cumprem as funções de beta-testers, além de sempre estarem dando sugestões e me incentivando a continuar.  
+R: Além de mim (Felipe Guaycuru), grande parte da sua existência se deve à minha esposa Najara, à minha irmã Paula Guaycuru e aos meus amigos que cumprem as funções de beta-testers, além de sempre estarem dando sugestões e me incentivando a continuar.  
 
